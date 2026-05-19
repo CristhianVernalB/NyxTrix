@@ -1,0 +1,80 @@
+# ==============================================================================
+# Mika Video Automation Suite - gitignore
+# ==============================================================================
+
+# Entornos virtuales de Python
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+pip-selfcheck.json
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Binarios locales
+# Evita subir carpetas de FFmpeg locales
+ffmpeg/
+
+# Carpetas multimedia y de salida temporales
+# (Descargas de IG, carpetas procesadas de TikTok, editor IA y multimedia general)
+ig/
+ig_procesados/
+tk_procesados/
+Videos/
+temp_ai_editor/
+
+# Archivos de medios individuales temporales en el directorio raíz o config
+*.mp4
+*.mp3
+*.wav
+*.aac
+*.srt
+subs_temp.srt
+config/test_subs.srt
+
+# Configuración sensible
+# Las cookies reales de sesión e historial de enlaces no deben subirse bajo ninguna circunstancia
+config/cookies.txt
+config/enlaces.txt
+.env
+
+# Archivos del sistema operativo y editores
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo

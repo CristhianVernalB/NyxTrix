@@ -1,0 +1,9 @@
+# ==============================================================================
+# Plantilla para config/enlaces.txt
+# ==============================================================================
+# Pega aquí los enlaces de los videos que deseas descargar masivamente (uno por línea).
+# Las líneas que comiencen con '#' serán ignoradas.
+
+https://www.tiktok.com/@usuario/video/1234567890123456789
+https://www.instagram.com/p/C1234567890/
+https://www.instagram.com/reel/C_abcde1234/

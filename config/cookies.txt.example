@@ -1,0 +1,20 @@
+# ==============================================================================
+# Plantilla para config/cookies.txt
+# ==============================================================================
+#
+# Para descargar videos de plataformas con restricciones (Instagram, TikTok), 
+# necesitas exportar tus cookies de sesión del navegador en formato Netscape.
+#
+# INSTRUCCIONES:
+# 1. Instala una extensión en tu navegador (ej: "Get cookies.txt LOCALLY" o "EditThisCookie").
+# 2. Ve a tiktok.com o instagram.com y asegúrate de iniciar sesión.
+# 3. Usa la extensión para exportar las cookies en formato "Netscape".
+# 4. Crea un archivo llamado 'cookies.txt' en esta misma carpeta ('config/') y pega el contenido.
+#
+# EJEMPLO DE FORMATO ESPERADO (Netscape format):
+#
+# .instagram.com	TRUE	/	TRUE	1807909317	datr	xxxxxx
+# .instagram.com	TRUE	/	TRUE	1804885318	ig_did	xxxxxx
+# .tiktok.com	TRUE	/	TRUE	1810152210	ttwid	xxxxxx
+#
+# NOTA: Este archivo está listado en '.gitignore' para evitar que subas tus credenciales reales a GitHub por error.
