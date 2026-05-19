@@ -1,5 +1,11 @@
 # NyxTrix
 
+[![Python](https://img.shields.io/badge/Python-3.x-blue.svg?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-Procesamiento-5E9621.svg?style=for-the-badge&logo=ffmpeg&logoColor=white)](https://ffmpeg.org/)
+[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-IA%20Visual-8E75C2.svg?style=for-the-badge&logo=google&logoColor=white)](https://aistudio.google.com/)
+[![Edge TTS](https://img.shields.io/badge/Edge%20TTS-Sintesis%20Voz-0078D7.svg?style=for-the-badge&logo=microsoft-edge&logoColor=white)](https://github.com/rany2/edge-tts)
+[![Licencia](https://img.shields.io/badge/Licencia-No%20Comercial-D83B01.svg?style=for-the-badge)](LICENSE)
+
 Una herramienta de línea de comandos altamente experimental y en fase de pruebas técnicas (Proof of Concept), diseñada exclusivamente con fines educativos, de investigación académica y estudio personal sobre el procesamiento de flujos multimedia, análisis de metadatos y generación automatizada de narración asistida por Inteligencia Artificial (Gemini y Edge TTS).
 
 ---
